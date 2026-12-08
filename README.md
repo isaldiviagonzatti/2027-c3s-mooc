@@ -4,7 +4,7 @@ Jupyter notebooks for the [Understanding Climate Data](https://climate.copernicu
 
 - **Read** the solved notebooks, with all outputs, in the Jupyter Book: <https://ecmwf-training.github.io/2027-c3s-mooc/>
 - **Run** the notebooks in Google Colab with the links below, or with the **Open in Colab** badge at the top of each notebook.
-- **Or run** them on the [ECMWF Data Store Service (DSS) JupyterHub](https://confluence.ecmwf.int/pages/viewpage.action?pageId=462526111): log in at <https://jupyterhub.ecmwf.int> with your ECMWF account, choose the **ECMWF Data Store Service** environment, clone this repository (`https://github.com/ecmwf-training/2027-c3s-mooc.git`) with the **Git** menu or a terminal, and open the notebook in `content/module-8/`. earthkit and cdsapi are already installed there.
+- **Or run** them on the [ECMWF Data Store Service (DSS) JupyterHub](https://confluence.ecmwf.int/pages/viewpage.action?pageId=462526111): log in at <https://jupyterhub.ecmwf.int> with your ECMWF account, choose the **Default** version and click **Start**, clone this repository (`https://github.com/ecmwf-training/2027-c3s-mooc.git`) with the **Git** menu or a terminal, and open the notebook in `content/module-8/`. earthkit and cdsapi are already installed there.
 
 ## Module 8: Advanced use of climate data and C3S tools
 

@@ -8,7 +8,7 @@ Each notebook comes in two versions:
 
 - **Solved version (this book).** All the code has already been run, so you can read the code, the explanations and the outputs (figures, tables and printed results) together, without running anything.
 - **Original version (Google Colab).** To run the code yourself, click the **Open in Colab** badge at the top of each notebook. You only need a free Google account. To keep your own changes, use **File > Save a copy in Drive** once the notebook is open in Colab.
-- **Original version (ECMWF DSS JupyterHub).** You can also run the notebooks on the [ECMWF Data Store Service JupyterHub](https://confluence.ecmwf.int/pages/viewpage.action?pageId=462526111) with your ECMWF account: log in at <https://jupyterhub.ecmwf.int>, choose the **ECMWF Data Store Service** environment, clone `https://github.com/ecmwf-training/2027-c3s-mooc.git` and open the notebook in `content/module-8/`.
+- **Original version (ECMWF DSS JupyterHub).** You can also run the notebooks on the [ECMWF Data Store Service JupyterHub](https://confluence.ecmwf.int/pages/viewpage.action?pageId=462526111) with your ECMWF account: log in at <https://jupyterhub.ecmwf.int>, choose the **Default** version and click **Start**, clone `https://github.com/ecmwf-training/2027-c3s-mooc.git` and open the notebook in `content/module-8/`.
 
 Most notebooks download data from the Copernicus data stores, such as the [Climate Data Store (CDS)](https://cds.climate.copernicus.eu). For these you need a free ECMWF account and must accept the licence of each dataset. Each notebook explains the steps in its *Before you start* section.
 

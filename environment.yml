@@ -17,6 +17,7 @@ dependencies:
   - matplotlib
   - cartopy  # used by earthkit-plots
   - geopandas
+  - rasterio  # used by earthkit-transforms to mask data with a country boundary
   - requests
   - jupyterlab
   - jupyterlab-myst
