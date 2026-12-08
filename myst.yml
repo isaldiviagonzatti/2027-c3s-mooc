@@ -13,8 +13,8 @@ project:
     - developer/*
   github: ecmwf-training/2027-c3s-mooc
   # No `thebe`/Binder block on purpose: learners run the notebooks in Google Colab
-  # (badge at the top of each notebook). The book shows only the solved notebooks
-  # with their saved outputs; nothing is executed when the book is built.
+  # (badge at the top of each notebook) or on the ECMWF DSS JupyterHub (steps in
+  # each notebook). The book shows only the solved notebooks with their saved outputs
   toc:
     - file: content/index.md
     - title: "Module 8: Advanced use of climate data and C3S tools"

@@ -6,7 +6,8 @@ channels:
 dependencies:
   - python=3.12
   - cdsapi>=0.7.0
-  - earthkit-data
+  # earthkit-transforms 0.5 needs earthkit-data < 1.0
+  - earthkit-data<1.0
   - numpy
   - pandas
   - scipy
@@ -14,9 +15,13 @@ dependencies:
   - dask
   - netCDF4
   - matplotlib
-  - cartopy
+  - cartopy  # used by earthkit-plots
   - geopandas
-  - regionmask
   - requests
   - jupyterlab
   - jupyterlab-myst
+  - pip
+  - pip:
+      # not available on conda-forge
+      - earthkit-plots
+      - earthkit-transforms
